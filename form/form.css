@@ -1,0 +1,215 @@
+body {
+  font-weight: 400;
+  font-family: "Lato", sans-serif;
+  background-color: #57D38C;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  background-color: #fff;
+  padding: 10px 25px 0 25px;
+  border-radius: 10px;
+}
+
+section {
+  display: flex;
+  justify-content: center;
+  padding-top: 100px;
+
+  background-image: url(/Image/graphic3.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.all button {
+  border: none;
+  background-color: white;
+}
+
+.all img{
+  height: 30px;
+  margin-bottom: 4px;
+  padding-top: 20px;
+  cursor: pointer;
+}
+
+.log {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 16px;
+}
+
+.log h2 {
+  font-size: 22px;
+}
+
+.log p{
+  color: #505050;
+  font-size: 16px;
+  text-align: center;
+  margin-top: 0;
+}
+
+.dir {
+ display: flex;
+ flex-direction: column;
+ gap: 10px;
+}
+
+input {
+  width: 280px;
+  padding: 12px 14px;
+  font-size: 10px;
+  background: rgb(247, 247, 247);
+  border: 1px solid transparent;
+  border-radius: 4px;
+  outline: none;
+}
+
+.dir input:focus {
+  border: 1px solid #007BB6;
+}
+
+.dir input::placeholder {
+  font-size: 10px;
+}
+
+.dir input:hover {
+  background-color: #f0f0f0;
+  transition: 0.5s;
+}
+
+.then {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.then a {
+  font-size: 13px;
+  text-decoration: none;
+  color: #505050;
+}
+
+.then a:hover {
+  text-decoration: underline;
+}
+
+.or {
+  font-size: 14px;
+  color: #505050;
+  padding-top: 40px;
+}
+
+.btn {
+  color: white;
+  background-color: #44C97D;
+  font-size: 13px;
+  border: none;
+  padding: 8px 26px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  box-shadow: 0 8px 3px #f0f0f0;
+  transition: 0.3s;
+}
+
+.icon {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  text-decoration: none;
+  color: #333;
+
+  padding: 6px 15px;
+  border-radius: 8px;                                                               
+  background: #f2f2f2;
+  transition: 0.3s;
+}
+
+
+.social-icons a:hover {
+  background: #e6e5e5;
+  transition: 0.5s;
+}
+
+.social-icons span {
+  font-size: 12px;
+}
+
+.new {
+  padding: 40px;
+}
+
+.new a {
+  color: black;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.new a::after {
+  content: '';
+  width: 0%;
+  height: 2px;
+  background-color: #44C97D;
+  display: block;
+  margin: auto;
+  transition: 0.3s;
+}
+
+.new a:hover::after {
+  width: 100%;
+}  
+
+.fa-facebook-f {
+  color: #ffffff;
+  font-size: 9px;
+  padding: 4px 5px;
+  border-radius: 50%;
+  height: 50%;
+  background-color: #3B5998;
+}
+
+
+.fa-google {
+  color: #ffffff;
+  font-size: 9px;
+  padding: 4px 6px;
+  border-radius: 50%;
+  height: 60%;
+  background-color: #DF5847;
+}
+
+.fa-linkedin-in {
+  color: #ffffff;
+  font-size: 9px;
+  padding: 4px 6px;
+  border-radius: 50%;
+  height: 60%;
+  background-color: #007BB6;
+}
